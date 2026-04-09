@@ -1,0 +1,7 @@
+{
+  "silence_threshold": 0.005458575,
+  "octave_cost": 0.001864402,
+  "octave_jump_cost": 0.191055514,
+  "voiced_unvoiced_cost": 0.304305398,
+  "window_size": 0.5
+}
